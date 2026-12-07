@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>我的個人網站</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f0;
+      color: #26352f;
+    }
+
+    /* 導覽列 */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: white;
+    }
+
+    nav h2 {
+      margin: 0;
+    }
+
+    nav a {
+      color: #26352f;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    /* 首頁 */
+    .hero {
+      text-align: center;
+      padding: 70px 20px;
+      background: #e5ebe4;
+    }
+
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid white;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #637168;
+    }
+
+    /* 內容區 */
+    section {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+    }
+
+    section h2 {
+      margin-top: 0;
+    }
+
+    /* 經歷列表 */
+    .experience-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 15px;
+    }
+
+    .experience-list li {
+      background: #f4f7f2;
+      border-left: 5px solid #7aa07a;
+      padding: 14px 16px;
+      border-radius: 10px;
+      line-height: 1.8;
+    }
+
+    /* 興趣愛好 */
+    .hobby-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .hobby-tags span {
+      background: #e9efe8;
+      color: #26352f;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    /* 社群連結 */
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .social-links a {
+      display: inline-block;
+      padding: 12px 22px;
+      background: #263f34;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    .social-links a:hover {
+      background: #64816e;
+    }
+
+    /* 頁尾 */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #26352f;
+      color: white;
+    }
+
+    /* 手機版 */
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      section {
+        margin: 20px 15px;
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- 導覽列 -->
+  <nav>
+    <h2>我的網站</h2>
+    <div>
+      <a href="#about">關於我</a>
+      <a href="#experience">個人經歷</a>
+      <a href="#hobbies">興趣愛好</a>
+      <a href="#social">社群網站</a>
+      <a href="#contact">聯絡我</a>
+    </div>
+  </nav>
+
+  <!-- 個人首頁 -->
+  <header class="hero">
+    <img src="https://github.com/w1714775075-cmd/-/commit/461eaf3394152e05188c19db13b61dbbbfb1abc7#diff-9686f353026af399b28564034813c6d430a4318df5645a05a99787c9a9d9e1f4" alt="我的個人照片">
+    <h1>王永利</h1>
+    <h2>學號：114193551</h2>
+    <p>歡迎來到我的個人網站</p>
+  </header>
+
+  <!-- 個人簡介 -->
+  <section id="about">
+    <h2>關於我 About Me</h2>
+    <p>
+      大家好！我是王永利，一名熱愛學習與分享的空大學生，
+      我的學號是114193551，
+      這是我的第二作業
+      我喜歡學習新事物、探索生活，
+      也喜歡透過網路分享我的生活與想法。
+    </p>
+    <p>
+      興趣：旅行、攝影、閱讀、學習新鮮事物
+    </p>
+  </section>
+
+  <!-- 個人經歷 -->
+  <section id="experience">
+    <h2>個人經歷 Experience</h2>
+    <ul class="experience-list">
+      <li><strong>2019</strong>：開始接觸數位內容製作與自我學習，建立對設計的興趣。</li>
+      <li><strong>2021</strong>：持續學習前端網頁設計與 HTML、CSS 基礎技術。</li>
+      <li><strong>2025</strong>：加入空大學習，預計完成相關課程並投入實務應用。</li>
+    </ul>
+  </section>
+
+  <!-- 興趣愛好 -->
+  <section id="hobbies">
+    <h2>興趣愛好</h2>
+    <p>我平常喜歡做些放鬆而且有創造力的事情，讓生活更充實。</p>
+    <div class="hobby-tags">
+      <span>健身</span>
+      <span>攝影</span>
+      <span>閱讀</span>
+      <span>學習</span>
+      <span>美食</span>
+      <span>設計</span>
+    </div>
+  </section>
+
+  <!-- 社群網站 -->
+  <section id="social">
+    <h2>我的社群 Social Media</h2>
+    <p>歡迎透過以下平台認識我。</p>
+
+    <div class="social-links">
+      <a href="https://www.instagram.com/"
+         target="_blank">Instagram</a>
+
+      <a href="https://www.facebook.com/"
+         target="_blank">Facebook</a>
+
+      <a href="https://line.me/"
+         target="_blank">LINE</a>
+    </div>
+  </section>
+
+  <!-- 聯絡方式 -->
+  <section id="contact">
+    <h2>聯絡我 Contact</h2>
+    <p>Email：114193551@WEBMAIL.NOU.EDU.TW</p>
+    <p>歡迎與我聯繫或交流。</p>
+  </section>
+
+  <!-- 頁尾 -->
+  <footer>
+    <p>© 2026 My Personal Website</p>
+  </footer>
+
+</body>
+</html>
